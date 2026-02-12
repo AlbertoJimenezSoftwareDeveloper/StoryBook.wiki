@@ -2,6 +2,7 @@
 
 
 Modern frint ends are built with components, not pages! * in progress
+documenting components**
 
 my living storybook using chromatic
 
