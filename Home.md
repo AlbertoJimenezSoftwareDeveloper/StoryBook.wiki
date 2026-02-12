@@ -13,7 +13,7 @@ often shared libraries are shared across. and entire state across multiple front
 Modern front ends are built with components, not pages! * in progress
 documenting components**
 
-my living storybook using chromatic
+my living storybook using chromatic , code is inside this repo, code tab
 
 
 https://698d7aeef2beb530a8385cfc-nchfgzbxml.chromatic.com/
