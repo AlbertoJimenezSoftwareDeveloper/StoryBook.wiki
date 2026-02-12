@@ -1,6 +1,10 @@
 # Welcome to my storyBook journey
 
-StoryBook integration : visualise, interact with and document components
+# What is storybook?
+
+StoryBook is a tool that helpus visualise, interact with and document components
+basically you need to follow the below steps to   build components for storybook in react
+in other words you are doing component Component-driven development with React & DOM testing 
 
 * 1.- Build one component at time 
 *   Build each component in isolation and define its relevant states
@@ -8,14 +12,20 @@ StoryBook integration : visualise, interact with and document components
 * Compose small components together 
 * 3.- Assemble pages and mock data
 
+# What problem is resolved using storybook ?
+
 often shared libraries are shared across. and entire state across multiple front end applications
 
-Modern front ends are built with components, not pages! * in progress
-documenting components**
+Modern front ends are built with components, not pages!  
+I did my hands on on StoryBook following the oficial tutorial for react 
+you can review my step by step in this repository in the code section you will see all
+my commit changes
 
-my living storybook using chromatic , code is inside this repo, code tab
 
+I deployed my storybook  using chromatic , so you can review my living storybook in the link 
+I conected this repo to chromatic to be able to deploy my storybook
 
 https://698d7aeef2beb530a8385cfc-nchfgzbxml.chromatic.com/
 
-Mocking APis calls 
+## What I cover for this Demo-tutorial?
+
