@@ -28,5 +28,12 @@ I conected this repo to chromatic to be able to deploy my storybook
 
 **https://698d7aeef2beb530a8385cfc-tcdtrzxkyw.chromatic.com/?path=/story/task--default**
 
-## What I cover for this Demo-tutorial?
+## What I learned for this Demo-tutorial?
+
+create a single component and its stories file
+
+There are two basic levels of organization in Storybook: the component and its child stories. Think of each story as a permutation of a component. You can have as many stories per component as you need.
+
+This example uses [Redux Toolkit](https://redux-toolkit.js.org/), the most effective toolset for developing applications for storing data with [Redux](https://redux.js.org/), to build a simple data model for our app. However, the pattern used here applies just as well to other data management libraries like [Apollo](https://www.apollographql.com/client/) and [MobX](https://mobx.js.org/).
+
 
