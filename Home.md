@@ -34,6 +34,11 @@ create a single component and its stories file
 
 There are two basic levels of organization in Storybook: the component and its child stories. Think of each story as a permutation of a component. You can have as many stories per component as you need.
 
-This example uses [Redux Toolkit](https://redux-toolkit.js.org/), the most effective toolset for developing applications for storing data with [Redux](https://redux.js.org/), to build a simple data model for our app. However, the pattern used here applies just as well to other data management libraries like [Apollo](https://www.apollographql.com/client/) and [MobX](https://mobx.js.org/).
+This example uses Redux Toolkit, Redux store (in src/lib/store.ts) to connect to a remote API and handle the various states for our application : (i.e., error, succeeded):
 
+In Storybook, decorators are a powerful way to wrap your stories with extra logic, markup, or context providers.
+
+excludeStories is a Storybook configuration field that prevents our mocked state to be treated as a story.
+
+Storybook's play functions are small snippets of code executed when the story renders in the UI. They are convenient helper methods to help you test use cases that otherwise weren't possible or required user intervention.
 
