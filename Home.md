@@ -23,13 +23,10 @@ my commit changes
 
 
 I deployed my storybook  using chromatic , so you can review my living storybook in the link 
-
-library : 
-https://698d7aeef2beb530a8385cfc-tcdtrzxkyw.chromatic.com/?path=/docs/inboxscreen--docs
-
+ 
 I conected this repo to chromatic to be able to deploy my storybook
 
-**https://698d7aeef2beb530a8385cfc-nchfgzbxml.chromatic.com/**
+**https://698d7aeef2beb530a8385cfc-tcdtrzxkyw.chromatic.com/?path=/story/task--default**
 
 ## What I cover for this Demo-tutorial?
 
