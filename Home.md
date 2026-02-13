@@ -25,7 +25,7 @@ my commit changes
 I deployed my storybook  using chromatic , so you can review my living storybook in the link 
 
 library : 
-<img width="1887" height="926" alt="image" src="https://698d7aeef2beb530a8385cfc-tcdtrzxkyw.chromatic.com/?path=/docs/inboxscreen--docs" />
+https://698d7aeef2beb530a8385cfc-tcdtrzxkyw.chromatic.com/?path=/docs/inboxscreen--docs
 
 I conected this repo to chromatic to be able to deploy my storybook
 
