@@ -28,7 +28,7 @@ I conected this repo to chromatic to be able to deploy my storybook
 
 **https://698d7aeef2beb530a8385cfc-tcdtrzxkyw.chromatic.com/?path=/story/task--default**
 
-## What I learned for this Demo-tutorial?
+# What I learned for this Demo-tutorial?
 
 create a single component and its stories file
 
